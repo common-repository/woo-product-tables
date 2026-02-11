@@ -1,4 +1,7 @@
-*** WBW Product Table ***
+*** Product Table for WooCommerce by WBW ***
+
+= 2.1.0 - 11/02/2026 =
+* Dev - Rename plugin from "Product Table by WBW" to "Product Table for WooCommerce by WBW".
 
 2024-10-17 - version 2.0.9
 * Minor issues fix

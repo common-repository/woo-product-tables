@@ -1,15 +1,15 @@
 <?php
 /**
- * Plugin Name: Product Table by WBW
+ * Plugin Name: Product Table for WooCommerce by WBW
  * Plugin URI: https://woobewoo.com/plugins/table-woocommerce-plugin/
  * Description: Post your product easy in tables
- * Version: 2.0.9
+ * Version: 2.1.0-dev
  * Author: woobewoo
  * Author URI: https://woobewoo.com
  * Text Domain: woo-product-tables
  * Domain Path: /languages
  * WC requires at least: 3.4.0
- * WC tested up to: 9.3.3
+ * WC tested up to: 10.5.1
  **/
 
 /**
